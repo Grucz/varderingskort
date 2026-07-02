@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Värderingskort</title>
+    <meta
+      name="description"
+      content="Värderingskort för workshops och gruppövningar. Slumpade påståenden att diskutera – inget upprepas förrän alla visats." />
+    <meta name="robots" content="noindex" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700&display=swap"
+      rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <main class="scen">
+      <div id="kort" class="kort" aria-live="polite">
+        <p id="korttext" class="korttext">Tryck på Nästa för att börja</p>
+      </div>
+
+      <div class="knappar">
+        <button id="foregaende" class="knapp knapp-bakat" type="button" disabled>
+          Föregående
+        </button>
+        <button id="nasta" class="knapp knapp-framat" type="button">
+          Nästa
+        </button>
+      </div>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
